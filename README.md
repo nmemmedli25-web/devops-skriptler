@@ -1,4 +1,4 @@
-# devops-skriptler
+# Server yoxlama skriptleri
 
 Muellif: Nergiz Memmedli
 
