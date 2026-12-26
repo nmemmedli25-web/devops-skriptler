@@ -1,4 +1,4 @@
-# devops-skriptler
+# Sirketin DevOps aletleri
 
 Muellif: Nergiz Memmedli
 
