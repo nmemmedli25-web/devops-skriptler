@@ -1,5 +1,5 @@
 #!/bin/bash
-SERVIS="ssh"
+SERVIS="cron"
 if systemctl is-active -q "$SERVIS"; then
   echo "$SERVIS isleyir"
 else
