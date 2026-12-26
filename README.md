@@ -1,0 +1,5 @@
+# devops-skriptler
+
+Muellif: Nergiz Memmedli
+
+Repozitoriyada bu Bash skriptleri var: haqqimda.sh, salam2.sh, fayl_info.sh, serverler.sh, yedek.sh, yoxla.sh
